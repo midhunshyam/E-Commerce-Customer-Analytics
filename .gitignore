@@ -1,0 +1,8 @@
+.DS_Store
+.venv
+__pycache__/
+.ipynb_checkpoints/
+data/
+models/segment_knn_reference.csv
+outputs/customer_segments.csv
+outputs/clv_predictions.csv
